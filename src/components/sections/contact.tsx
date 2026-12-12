@@ -38,14 +38,14 @@ const ContactSection = () => {
                   rel="noopener noreferrer"
                   href={config.social.telegram}
                   className="cursor-can-hover"
-                  aria-label="Telegram (@Ergashev_Nz)"
+                  aria-label={`Telegram (${config.social.telegramHandle})`}
                 >
                   <Button
                     variant="outline"
                     className="gap-2 hover:text-[#229ED9] transition-colors"
                   >
                     <SiTelegram size={18} />
-                    <span>@Ergashev_Nz</span>
+                    <span>{config.social.telegramHandle}</span>
                   </Button>
                 </Link>
               )}

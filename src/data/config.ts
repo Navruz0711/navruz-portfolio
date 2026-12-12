@@ -104,7 +104,8 @@ const config = {
     instagram: "",
     facebook: "",
     github: "https://github.com/Navruz0711",
-    telegram: "https://t.me/Ergashev_Nz",
+    telegram: "https://t.me/joshwebdev",
+    telegramHandle: "@joshwebdev",
   },
 };
 export { config };

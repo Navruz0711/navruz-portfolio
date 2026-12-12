@@ -148,7 +148,7 @@ const HeroSection = () => {
                         target="_blank"
                         className="cursor-can-hover"
                         rel="noopener noreferrer"
-                        aria-label="Telegram (@Ergashev_Nz)"
+                        aria-label={`Telegram (${config.social.telegramHandle})`}
                       >
                         <Button variant={"outline"} className="hover:text-[#229ED9]">
                           <SiTelegram size={24} />
